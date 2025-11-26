@@ -1,0 +1,96 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 120px;
+    margin-top: 40px;
+    /* background-color: brown; */
+}
+
+.hero h1{
+        /* border: 1px solid red; */
+        color: black;
+        /* background-color: brown; */
+
+}
+.hero:hover h1{
+    color: brown;
+}
+.start:hover li{
+    color: blue;
+    
+}
+.start ul{
+    display: flex;
+    gap: 50px;
+    font-weight: 900;
+    font-size: 2.8em;
+    list-style: none;
+    color: black;
+    /* border: 1px solid red; */
+    /* background-color: brown; */
+
+
+    
+}
+
+.get-start{
+    padding: 20px 120px;
+    margin-top: 70px;
+}
+.get-start h6{
+    font-size: 1.5em;
+    color: brown;
+    font-weight: 900;
+
+}
+
+.get-start h1{
+    font-size: 1.9em;
+    
+    font-weight: 900;
+
+}
+.get-start p{
+    font-size: 1em;
+    font-weight: 900;
+    margin-top: 5px;
+
+}
+ 
+.RIGHT{
+    display: flex;
+    padding: 20px 120px;
+    gap: 40px;
+
+}
+.box{
+    /* background-color: brown; */
+    width: 440px;
+    height: 420px;
+    margin-top: 20px;
+
+}
+.LEFT img{
+    width: 720px;
+    height: 560px;
+}
+
+.LEFT{
+    /* background-color: blue; */
+    width: 750px;
+    height: 520px;
+
+}
+.Amount{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.ali{
+    margin-top: 40px;
+}
